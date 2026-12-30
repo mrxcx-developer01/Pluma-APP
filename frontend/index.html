@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0A0A0C">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="pluma-api" content="http://localhost:5000">
+  <meta name="pluma-google-client-id" content="">
+  <meta name="pluma-school" content="demo-school">
+  <title>Pluma | School learning workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link id="fontLink" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="viewport">
+
+<header class="top">
+    <a class="brand" href="#home" aria-label="Pluma home">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="data:image/png;base64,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" alt="" width="28" height="28">
+      </span>
+      <span class="brand-name">Pluma</span>
+    </a>
+
+    <nav class="pnav" id="pnav" aria-label="Site">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#guide">Guide</a>
+      <a href="#tips">Tips</a>
+      <a href="#schools">For schools</a>
+    </nav>
+
+    <div class="top-right">
+      <div class="top-search" id="topSearchWrap">
+        <label class="sr-only" for="pageSearch">Search this page</label>
+        <input id="pageSearch" class="top-search-input" type="search" placeholder="Search page..." autocomplete="off">
+      </div>
+
+      <div class="top-actions">
+        <button class="btn ghost sm" id="prn" type="button" hidden>Print</button>
+        <button class="btn ghost sm icon-btn" id="notifBtn" type="button" aria-haspopup="true" aria-expanded="false" title="Notifications">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 17h5l-1.4-1.4A2 2 0 0 1 18 14.2V11a6 6 0 1 0-12 0v3.2a2 2 0 0 1-.6 1.4L4 17h5"/><path d="M9 17a3 3 0 0 0 6 0"/></svg>
+          <span class="notif-dot" id="notifDot" hidden></span>
+        </button>
+
+        <div class="header-controls" id="headerControls">
+          <button class="btn sec sm header-toggle" id="lang" type="button" aria-pressed="false">Filipino</button>
+          <button class="btn sec sm header-toggle" id="liteTop" type="button" aria-pressed="false">Low data mode</button>
+          <button class="btn sec sm header-toggle" id="themeToggleTop" type="button" aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+            <span class="theme-icon" aria-hidden="true">&#9790;</span>
+            <span class="theme-label" id="themeLabelTop">Dark mode</span>
+          </button>
+          <button class="btn sec sm header-toggle" id="adminBtn" type="button" title="School administrator sign-in">Admin</button>
+          <a class="btn" id="goin" href="#signin" data-i="signin">Sign in</a>
+        </div>
+
+        <div class="profile-menu" id="profileMenu">
+          <button class="btn sec sm profile-trigger" id="profileBtn" type="button" aria-haspopup="true" aria-expanded="false">
+            <span class="avatar-mini" id="topAvatar">G</span>
+            <span id="profileBtnLabel">Menu</span>
+          </button>
+          <div class="profile-pop" id="profilePop" hidden>
+            <div class="profile-pop-head">
+              <span class="avatar-mini avatar-lg" id="menuAvatar">G<span class="online-dot" aria-hidden="true"></span></span>
+              <div>
+                <strong id="who">Guest</strong>
+                <span id="whoRole" class="muted">Not signed in</span>
+              </div>
+            </div>
+            <div class="menu-lang" aria-label="Language">
+              <span class="menu-label">Language</span>
+              <div class="lang-switch">
+                <button id="len" class="btn ghost sm" type="button" aria-pressed="true" title="Switch to English">English</button>
+                <button id="lfil" class="btn ghost sm" type="button" aria-pressed="false" title="Gawing Filipino">Filipino</button>
+              </div>
+            </div>
+            <a class="menu-item" id="menuProfile" href="#settings"><span class="mi" aria-hidden="true">&#128100;</span><span>Profile</span></a>
+            <a class="menu-item" id="menuSettings" href="#settings"><span class="mi" aria-hidden="true">&#9881;</span><span>Settings</span></a>
+            <button class="menu-item" id="themeToggle" type="button" aria-pressed="false"><span class="mi theme-icon" aria-hidden="true">&#9790;</span><span id="themeLabel">Dark mode</span></button>
+            <button class="menu-item" id="lite" type="button" aria-pressed="false"><span class="mi" aria-hidden="true">&#128246;</span><span>Low data mode</span></button>
+            <div class="menu-sep"></div>
+            <button class="menu-item danger" id="out" type="button" hidden><span class="mi" aria-hidden="true">&#10140;</span><span>Sign out</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="pub">
+
+    <div id="phome">
+
+      <section class="hero hero-home">
+                <div class="hero-copy">
+          <p class="eyebrow">School workspace for learning and management</p>
+          <h1 data-i="h1">Education deserves a better workspace.</h1>
+          <p class="hero-lead" data-i="sub">PLUMA brings students, teachers, parents, and school administrators together in one accessible platform for classes, learning activities, and school coordination.</p>
+          <div class="hero-actions">
+            <a class="btn" id="heroSignin" href="#signin" data-i="getStarted">Get started</a>
+            <a class="btn sec" id="heroRegister" href="#features" data-i="explorePluma">Explore PLUMA</a>
+          </div>
+          <div class="hero-trust" aria-label="Highlights">
+            <span>Works offline</span>
+            <span>Filipino &amp; English</span>
+            <span>Low data mode</span>
+            <span>Role-based access</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-panel">
+            <div class="hero-panel-top mac-window-bar">
+              <div class="mac-dots" aria-hidden="true">
+                <span class="mac-dot red"></span>
+                <span class="mac-dot yellow"></span>
+                <span class="mac-dot green"></span>
+              </div>
+              <div class="mac-tabs">
+                <button type="button" class="mac-tab" data-preview-tab="features">Features</button>
+                <button type="button" class="mac-tab" data-preview-tab="guide">Guide</button>
+              </div>
+            </div>
+            <div class="preview-app">
+              <div class="preview-side">
+                <div class="preview-nav-item on">Home</div>
+                <div class="preview-nav-item">Classes</div>
+                <div class="preview-nav-item">Subjects</div>
+                <div class="preview-nav-item">Quizzes</div>
+                <div class="preview-nav-item">Notes</div>
+              </div>
+              <div class="preview-main">
+                <div class="preview-pane" data-preview-pane="workspace">
+                  <div class="preview-greet">
+                    <div>
+                      <div class="preview-kicker">Dashboard</div>
+                      <div class="preview-title">Welcome back</div>
+                    </div>
+                    <div class="preview-pill">Tasks and updates</div>
+                  </div>
+                  <div class="preview-stats">
+                    <div class="preview-stat"><b>3</b><span>Classes</span></div>
+                    <div class="preview-stat"><b>2</b><span>Due this week</span></div>
+                    <div class="preview-stat"><b>85%</b><span>Best quiz score</span></div>
+                  </div>
+                  <div class="preview-list">
+                    <div class="preview-list-head">Today</div>
+                    <div class="preview-row"><span class="preview-row-name">Science 8 — Quiz</span><span class="preview-row-meta">10:00 AM</span></div>
+                    <div class="preview-row"><span class="preview-row-name">Mathematics 7 — Worksheet</span><span class="preview-row-meta">Due Thu</span></div>
+                    <div class="preview-row"><span class="preview-row-name">English 9 — Group poster</span><span class="preview-row-meta">In progress</span></div>
+                  </div>
+                </div>
+
+                <div class="preview-pane" data-preview-pane="features" hidden>
+                  <div class="preview-greet">
+                    <div>
+                      <div class="preview-kicker">Features</div>
+                      <div class="preview-title">Tools for every role</div>
+                    </div>
+                  </div>
+                  <div class="preview-list">
+                    <div class="preview-list-head">Included</div>
+                    <div class="preview-row"><span class="preview-row-name">Classes and lessons</span><span class="preview-row-meta">Ready</span></div>
+                    <div class="preview-row"><span class="preview-row-name">Quizzes and flashcards</span><span class="preview-row-meta">Ready</span></div>
+                    <div class="preview-row"><span class="preview-row-name">Notes and study plan</span><span class="preview-row-meta">Ready</span></div>
+                  </div>
+                </div>
+
+                <div class="preview-pane" data-preview-pane="guide" hidden>
+                  <div class="preview-greet">
+                    <div>
+                      <div class="preview-kicker">Guide</div>
+                      <div class="preview-title">Get started quickly</div>
+                    </div>
+                  </div>
+                  <div class="preview-list">
+                    <div class="preview-list-head">Steps</div>
+                    <div class="preview-row"><span class="preview-row-name">1. Create your account</span><span class="preview-row-meta">Done</span></div>
+                    <div class="preview-row"><span class="preview-row-name">2. Join with a code</span><span class="preview-row-meta">Next</span></div>
+                    <div class="preview-row"><span class="preview-row-name">3. Learn at your pace</span><span class="preview-row-meta">Next</span></div>
+                  </div>
+                </div>
+
+                <div class="preview-pane" data-preview-pane="classes" hidden>
+                  <div class="preview-greet">
+                    <div>
+                      <div class="preview-kicker">Classes</div>
+                      <div class="preview-title">Your classes</div>
+                    </div>
+                  </div>
+                  <div class="preview-list">
+                    <div class="preview-list-head">Joined</div>
+                    <div class="preview-row"><span class="preview-row-name">Science 8</span><span class="preview-row-meta">Active</span></div>
+                    <div class="preview-row"><span class="preview-row-name">Mathematics 7</span><span class="preview-row-meta">Active</span></div>
+                    <div class="preview-row"><span class="preview-row-name">English 9</span><span class="preview-row-meta">Active</span></div>
+                  </div>
+                </div>
+
+                <div class="preview-pane" data-preview-pane="subjects" hidden>
+                  <div class="preview-greet">
+                    <div>
+                      <div class="preview-kicker">Subjects</div>
+                      <div class="preview-title">Subjects by grade</div>
+                    </div>
+                  </div>
+                  <div class="preview-list">
+                    <div class="preview-list-head">Grade 7</div>
+                    <div class="preview-row"><span class="preview-row-name">English</span><span class="preview-row-meta">Open</span></div>
+                    <div class="preview-row"><span class="preview-row-name">Mathematics</span><span class="preview-row-meta">Open</span></div>
+                    <div class="preview-row"><span class="preview-row-name">Science</span><span class="preview-row-meta">Open</span></div>
+                  </div>
+                </div>
+
+                <div class="preview-pane" data-preview-pane="quizzes" hidden>
+                  <div class="preview-greet">
+                    <div>
+                      <div class="preview-kicker">Quizzes</div>
+                      <div class="preview-title">Practice and check</div>
+                    </div>
+                  </div>
+                  <div class="preview-list">
+                    <div class="preview-list-head">Available</div>
+                    <div class="preview-row"><span class="preview-row-name">Science 8 Quiz</span><span class="preview-row-meta">10 questions</span></div>
+                    <div class="preview-row"><span class="preview-row-name">Math 7 Review</span><span class="preview-row-meta">8 questions</span></div>
+                    <div class="preview-row"><span class="preview-row-name">English 9 Check</span><span class="preview-row-meta">5 questions</span></div>
+                  </div>
+                </div>
+
+                <div class="preview-pane" data-preview-pane="notes" hidden>
+                  <div class="preview-greet">
+                    <div>
+                      <div class="preview-kicker">Notes</div>
+                      <div class="preview-title">Study notes</div>
+                    </div>
+                  </div>
+                  <div class="preview-list">
+                    <div class="preview-list-head">Saved</div>
+                    <div class="preview-row"><span class="preview-row-name">Science reviewer</span><span class="preview-row-meta">Saved</span></div>
+                    <div class="preview-row"><span class="preview-row-name">Math formulas</span><span class="preview-row-meta">Saved</span></div>
+                    <div class="preview-row"><span class="preview-row-name">English notes</span><span class="preview-row-meta">Saved</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+</section>
+
+      <section class="band" id="pub-subjects">
+        <div class="pw">
+          <h1 id="subjPubTitle">Subjects by grade</h1>
+          <p class="lead" id="subjPubLead">Choose a grade to see its subjects.</p>
+          <div id="subjPub" class="subj-host"></div>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="strip" aria-hidden="true">
+          <div class="track" id="track"></div>
+        </div>
+
+        <div class="show">
+          <div class="phone" aria-hidden="true">
+            <div class="ph-h">Today</div>
+            <div class="ph-r"><b>Science 8</b><span>Quiz at 10:00</span></div>
+            <div class="ph-r"><b>Mathematics 7</b><span>Worksheet due Thursday</span></div>
+            <div class="ph-r"><b>English 9</b><span>Group poster, 2 of 5 done</span></div>
+            <div class="ph-r on"><b>Offline ready</b><span>Notes saved on this phone</span></div>
+          </div>
+
+          <div class="steps">
+            <h2>Start in three steps</h2>
+            <div><b>1. Create your account</b><p>Pick student, teacher or parent. School administrators use the school admin account.</p></div>
+            <div><b>2. Join with a code</b><p>Type the code your teacher gave you.</p></div>
+            <div><b>3. Learn at your pace</b><p>Quizzes, flashcards, notes and a study plan in one place.</p></div>
+            <a class="btn sec" href="#guide" style="margin-top:8px">Read the guide</a>
+          </div>
+        </div>
+
+        <dl class="dl">
+          <div>
+            <dt>Works offline</dt>
+            <dd>Read lessons and draft tasks without a signal. Saved notes and preferences stay on this device.</dd>
+          </div>
+          <div>
+            <dt>Low data mode</dt>
+            <dd>Text first screens with no web font or moving strip, for students on limited data.</dd>
+          </div>
+          <div>
+            <dt>Filipino and English</dt>
+            <dd>Switch the interface language at any time.</dd>
+          </div>
+          <div>
+            <dt>School and division levels</dt>
+            <dd>Administrators oversee school membership, teachers manage classes, and parents follow progress.</dd>
+          </div>
+          <div>
+            <dt>Group projects</dt>
+            <dd>Roles, contribution tracking and peer evaluation for fair grading.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="band">
+        <div class="dl faq">
+          <h2 style="font-size:1.4rem;margin-bottom:8px">Common questions</h2>
+          <details>
+            <summary>Do I need internet to study?</summary>
+            <p>Saved study notes and learning preferences stay in this browser. School account data and submissions require an internet connection.</p>
+          </details>
+          <details>
+            <summary>Will Pluma use a lot of data?</summary>
+            <p>Turn on Low data mode at the top of the page to keep screens text first and skip the web font.</p>
+          </details>
+          <details>
+            <summary>Who can see my progress?</summary>
+            <p>You, your teachers, and a parent or guardian linked to your account.</p>
+          </details>
+          <details>
+            <summary>How do I join my teacher’s class or quiz?</summary>
+            <p>Sign in, then type the code your teacher gave you on the Home page.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <section id="pauth" class="auth-page" hidden>
+      <div class="auth-wrap">
+        <a class="auth-back" href="#home" id="authBack">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          <span data-i="backHome">Back to home</span>
+        </a>
+
+        <div class="auth-card card">
+          <form class="login auth-form" id="login" novalidate>
+            <h1 id="ltitle" data-i="signin">Sign in</h1>
+
+            <div id="namerow" class="field" hidden>
+              <label for="nm">Full name</label>
+              <input id="nm" type="text" autocomplete="name" maxlength="120" aria-describedby="lerr" placeholder="Full name">
+            </div>
+
+            <div class="field">
+              <label for="em">Email</label>
+              <input id="em" type="email" autocomplete="username" maxlength="254" required aria-describedby="lerr" placeholder="Email address">
+            </div>
+
+            <div class="field field-password">
+              <label for="pw">Password</label>
+              <div class="pw-wrap">
+                <input id="pw" type="password" autocomplete="current-password" required aria-describedby="lerr" placeholder="Password">
+                <button type="button" class="pw-toggle" id="pwToggle" aria-label="Show password" aria-pressed="false" title="Show password">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/>
+                    <circle cx="12" cy="12" r="2.8"/>
+                  </svg>
+                </button>
+              </div>
+              <div class="forgot-row">
+                <button type="button" class="link-btn" id="forgotBtn">Forgot password?</button>
+              </div>
+            </div>
+
+            <div id="rolebox" class="field">
+              <span class="lbl">I am a</span>
+              <div class="roles" role="group" aria-label="I am a">
+                <button type="button" class="rc" data-role="student" aria-pressed="true"><b>Student</b><span>Get lessons and activities</span></button>
+                <button type="button" class="rc" data-role="teacher" aria-pressed="false"><b>Teacher</b><span>Make lessons, give activities</span></button>
+                <button type="button" class="rc" data-role="parent" aria-pressed="false"><b>Parent</b><span>Follow your child's progress</span></button>
+              </div>
+            </div>
+            <input type="hidden" id="role" value="student">
+
+            <p class="err" id="lerr" role="alert"></p>
+            <div class="err-notice" id="retryNotice" role="alert" hidden></div>
+
+            <div id="verifyBox" class="verify-box" hidden>
+              <label for="vcode">Verification code</label>
+              <input id="vcode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6-digit code" aria-describedby="lerr">
+              <div class="verify-actions">
+                <button class="btn sec" type="button" id="verifyBtn">Verify email</button>
+                <button class="btn sec" type="button" id="resendBtn">Resend code</button>
+              </div>
+            </div>
+
+            <div id="resetBox" class="reset-box" hidden>
+              <p class="auth-sub" id="resetMsg" style="margin:0 0 6px">Enter your email and we’ll send a 6-digit reset code.</p>
+
+              <div id="resetStep2" hidden>
+                <label for="rcode">Reset code</label>
+                <input id="rcode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6-digit code" aria-describedby="lerr">
+                <label for="npw">New password</label>
+                <div class="pw-wrap">
+                  <input id="npw" type="password" autocomplete="new-password" placeholder="New password" aria-describedby="lerr">
+                  <button type="button" class="pw-toggle" id="npwToggle" aria-label="Show password" aria-pressed="false" title="Show password">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/>
+                      <circle cx="12" cy="12" r="2.8"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <button class="btn block" type="button" id="sendResetBtn">Send code</button>
+              <button class="btn block" type="button" id="doResetBtn" hidden>Reset password</button>
+              <button class="link-btn auth-link" type="button" id="resendResetBtn" hidden>Resend code</button>
+              <button class="link-btn auth-link" type="button" id="cancelResetBtn">Back to sign in</button>
+            </div>
+
+            <div class="auth-actions">
+              <button class="btn" type="submit" id="authSubmit" data-i="signin">Sign in</button>
+              <button class="btn sec block" type="button" id="googleBtn">Continue with Google</button>
+              <button class="btn sec" type="button" id="swmode">New here? Create an account</button>
+            </div>
+
+            <div id="googleRoleBox" class="verify-box" hidden>
+              <p class="muted" id="googleRoleMsg" style="margin:0 0 10px">Choose your account type to finish Google sign-in.</p>
+              <div class="roles" role="group" aria-label="Choose your account type">
+                <button type="button" class="rc grole" data-grole="student" aria-pressed="true"><b>Student</b><span>Get lessons and activities</span></button>
+                <button type="button" class="rc grole" data-grole="teacher" aria-pressed="false"><b>Teacher</b><span>Make lessons, give activities</span></button>
+                <button type="button" class="rc grole" data-grole="parent" aria-pressed="false"><b>Parent</b><span>Follow your child's progress</span></button>
+              </div>
+              <input type="hidden" id="grole" value="student">
+              <div class="verify-actions">
+                <button class="btn sec" type="button" id="googleCompleteBtn">Continue</button>
+              </div>
+            </div>
+
+            <div class="notice" id="authNotice" hidden></div>
+          </form>
+        </div>
+
+        <p class="hint auth-footnote"><span data-i="authFoot">By continuing, you agree to Pluma's</span> <a href="terms.html" data-i="termsLink">Terms</a> <span data-i="authAnd">and</span> <a href="privacy-policy.html" data-i="privacyLink">Privacy Policy</a>.</p>
+      </div>
+    </section>
+
+    <section id="pg" hidden>
+      <div class="gwrap">
+        <div class="page-head">
+          <p class="eyebrow">Guide</p>
+          <div class="page-head-grid">
+            <h1>Learn Pluma, one short guide at a time.</h1>
+            <p class="lead">Nine short lessons take you from a new account to quizzes and a study plan. Tick each one off as you go.</p>
+          </div>
+        </div>
+
+        <div class="gcols">
+          <aside class="card gside">
+            <div class="gprog">
+              <b>Your progress</b>
+              <span id="gcount">0 of 9</span>
+            </div>
+            <span class="bar"><i id="gbar" style="width:0"></i></span>
+            <div id="glist"></div>
+          </aside>
+
+          <article class="card gmain">
+            <p class="hint" id="gtag" style="margin:0"></p>
+            <h2 id="gtitle"></h2>
+            <p id="gbody"></p>
+            <div class="gbtns">
+              <button class="btn" id="gdone" type="button">Mark as complete</button>
+              <button class="btn sec" id="gnext" type="button">Next lesson</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pf" hidden>
+      <div class="pw">
+        <div class="page-head">
+          <p class="eyebrow">Features</p>
+          <div class="page-head-grid">
+            <h1>Everything you need to run your class.</h1>
+            <p class="lead">A shared workspace for classes, lessons, quizzes, notes, and progress with access based on your school role.</p>
+          </div>
+        </div>
+        <div id="fgroups"></div>
+      </div>
+    </section>
+
+    <section id="pb" hidden>
+      <div class="pw">
+        <div class="page-head">
+          <p class="eyebrow">Tips</p>
+          <div class="page-head-grid">
+            <h1>Study tips.</h1>
+            <p class="lead">Short, practical reading on studying, group work and staying on track, written for how school works here.</p>
+          </div>
+        </div>
+        <div class="tips" id="tips"></div>
+      </div>
+    </section>
+
+    <section id="ps" hidden>
+      <div class="pw">
+        <div class="page-head">
+          <p class="eyebrow">For schools</p>
+          <div class="page-head-grid">
+            <h1>Pluma for schools.</h1>
+            <p class="lead">Pluma works on every phone. These are the tools a school needs on top, and what each person can see.</p>
+          </div>
+        </div>
+
+        <div class="fc4" style="max-width:760px;margin:0 auto 32px">
+          <div>
+            <b>Parent view <span class="ptag">Available</span></b>
+            <span>Parents follow progress and deadlines in read only mode.</span>
+          </div>
+          <div>
+            <b>Teacher tools <span class="ptag">Available</span></b>
+            <span>Write quizzes, share class codes and publish notes.</span>
+          </div>
+          <div>
+            <b>Printable pages <span class="ptag">Available</span></b>
+            <span>Print any page for students without a device.</span>
+          </div>
+          <div>
+            <b>Text reminders <span class="ptag">Not enabled</span></b>
+            <span>Text delivery requires a school messaging provider. Notices inside Pluma remain available.</span>
+          </div>
+          <div>
+            <b>School administration <span class="ptag">Available</span></b>
+            <span>Manage school memberships, classes and access within your school.</span>
+          </div>
+          <div>
+            <b>Offline synchronization <span class="ptag">Not enabled</span></b>
+            <span>Assignments, grading and attendance require an active connection.</span>
+          </div>
+        </div>
+
+        <div class="card scroll perm" style="max-width:760px;margin:0 auto">
+          <table>
+            <thead>
+              <tr>
+                <th>What they can do</th>
+                <th>Student</th>
+                <th>Teacher</th>
+                <th>Parent</th>
+                <th>School admin</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Join classes and tick off tasks</td>
+                <td><span class="perm-yes">Yes</span></td>
+                <td><span class="perm-no">No</span></td>
+                <td><span class="perm-tag">Read only</span></td>
+                <td><span class="perm-no">No</span></td>
+              </tr>
+              <tr>
+                <td>See class progress</td>
+                <td><span class="perm-tag">Own</span></td>
+                <td><span class="perm-tag">Own classes</span></td>
+                <td><span class="perm-tag">Own child</span></td>
+                <td><span class="perm-tag">Own school</span></td>
+              </tr>
+              <tr>
+                <td>Make quizzes and notes</td>
+                <td><span class="perm-no">No</span></td>
+                <td><span class="perm-yes">Yes</span></td>
+                <td><span class="perm-no">No</span></td>
+                <td><span class="perm-no">No</span></td>
+              </tr>
+              <tr>
+                <td>Manage school members and classes</td>
+                <td><span class="perm-no">No</span></td>
+                <td><span class="perm-tag">Assigned classes</span></td>
+                <td><span class="perm-no">No</span></td>
+                <td><span class="perm-yes">Yes</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card" style="max-width:760px;margin:24px auto 0;padding:24px;text-align:center">
+          <h2 style="font-size:1.4rem">Start free</h2>
+          <p style="color:var(--muted);margin:6px 0 16px">Create a student, teacher or parent account in a minute. Parent access is confirmed by the linked student. Administrator accounts are issued by the school.</p>
+          <a class="btn" id="schoolSignup" href="#home">Create an account</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="dark">
+      <div class="fi">
+        <div>
+          <div class="foot-brand">
+            <img src="data:image/png;base64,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" alt="" width="32" height="32">
+            <b>Pluma</b>
+          </div>
+          <p>Learning for public schools. Works offline, saves data, and speaks Filipino and English.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="#home">Home</a>
+          <a href="#features">Features</a>
+          <a href="#guide">Guide</a>
+          <a href="#tips">Tips</a>
+          <a href="#schools">For schools</a>
+        </div>
+        <div>
+          <h3>For every learner</h3>
+          <span>Larger text, dyslexia-friendly font, high contrast and read aloud.</span>
+        </div>
+      </div>
+      <div class="fi small">
+        Pluma. Made for public-school learners.
+        <span class="legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms and Conditions</a>
+        </span>
+      </div>
+    </footer>
+  </div>
+
+  <div class="shell" id="app" hidden>
+    <nav class="side" aria-label="Main">
+      <div id="sideNav" class="side-nav"></div>
+    </nav>
+
+    <!-- Mobile app shell: bottom navigation and a grouped "More" sheet -->
+    <div class="mmore-back" id="mmoreBack" hidden></div>
+    <div class="mmore" id="mmore" hidden role="dialog" aria-label="More sections" aria-modal="false">
+      <div class="mmore-h">
+        <div>
+          <span class="mmore-k">Pluma</span>
+          <h2>All sections</h2>
+        </div>
+        <button type="button" class="btn sec sm" id="mmoreClose">Close</button>
+      </div>
+
+      <div class="mmore-groups" id="mobileNav"></div>
+    </div>
+
+    <main class="content" id="main">
+      <section id="v-home" class="view">
+        <div class="dash-head">
+          <div>
+            <p class="dash-kicker" id="homeKicker">Workspace</p>
+            <h1 id="hello">Welcome</h1>
+            <p class="dash-sub" id="homeSub">Your classes, learning tools, and progress in one place.</p>
+          </div>
+        </div>
+
+        <div id="adminDash" hidden>
+          <div class="stats stats-dashboard admin-stats">
+            <button type="button" class="stat-card stat-link" id="statStudents"><span class="stat-label">Students</span><b id="countStudents">0</b></button>
+            <button type="button" class="stat-card stat-link" id="statTeachers"><span class="stat-label">Teachers</span><b id="countTeachers">0</b></button>
+            <button type="button" class="stat-card stat-link" id="statParents"><span class="stat-label">Parents</span><b id="countParents">0</b></button>
+            <button type="button" class="stat-card stat-link" id="statClasses"><span class="stat-label">Classes</span><b id="countClasses">0</b></button>
+          </div>
+
+          <div class="dash-grid admin-dash-grid">
+            <div class="card panel">
+              <div class="panel-head"><div><h2>Setup checklist</h2><p class="muted">Finish these steps to get your school ready.</p></div></div>
+              <ul class="checklist" id="setupChecklist">
+                <li id="checkTeachers"><span class="check-box" aria-hidden="true"></span><div><b>Add teachers</b><span>Create teacher accounts for your school.</span></div><a class="btn sec sm" href="#people">Open People</a></li>
+                <li id="checkClasses"><span class="check-box" aria-hidden="true"></span><div><b>Create classes</b><span>Set up classes for each section.</span></div><a class="btn sec sm" href="#classes">Open Classes</a></li>
+                <li id="checkStudents"><span class="check-box" aria-hidden="true"></span><div><b>Enroll students</b><span>Have students create accounts and join with class codes.</span></div><a class="btn sec sm" href="#people">Open People</a></li>
+              </ul>
+            </div>
+
+            <div class="card panel">
+              <div class="panel-head"><div><h2>Recent activity</h2><p class="muted">Latest sign-ins and actions.</p></div><a class="btn sec sm" href="#activity">View all</a></div>
+              <ul class="list compact" id="adminRecent"></ul>
+              <p class="hint" id="adminRecentEmpty" hidden>No recent activity yet.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="defaultDash">
+        <div class="stats stats-dashboard">
+          <div class="stat-card"><span class="stat-label" id="leftLabel">Tasks due this week</span><b id="left">0</b></div>
+          <div class="stat-card"><span class="stat-label" id="ptsLabel">Best quiz score</span><b id="pts">0</b></div>
+        </div>
+
+        <div class="dash-grid">
+          <form class="card panel join-panel" id="jn" novalidate>
+            <div class="panel-head">
+              <div>
+                <h2>Join a class or quiz</h2>
+                <p class="muted">Enter the code from your teacher to access a class or activity.</p>
+              </div>
+            </div>
+            <div class="join">
+              <input id="code" type="text" placeholder="Enter code (e.g. SCI8)" aria-label="Class or quiz code" autocomplete="off">
+              <button class="btn" type="submit">Join</button>
+            </div>
+            <p class="hint" id="jmsg" role="status">Your teacher gives you the code. Try SCI8.</p>
+          </form>
+
+          <div class="card panel focus-panel">
+            <div class="panel-head">
+              <div>
+                <h2>Today</h2>
+                <p class="muted">A quick place to pick up where you left off.</p>
+              </div>
+            </div>
+            <ul class="focus-list">
+              <li><span class="focus-dot"></span><div><b>Check your classes</b><span>See lessons, announcements, and assigned work.</span></div></li>
+              <li><span class="focus-dot"></span><div><b>Review with flashcards</b><span>Practice key terms before your next quiz.</span></div></li>
+              <li><span class="focus-dot"></span><div><b>Track progress</b><span>Open Classes to view due tasks and progress.</span></div></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card panel parent-panel" id="pnote" hidden>
+          <div class="panel-head">
+            <div>
+              <h2>Parent overview</h2>
+              <p class="muted">Read-only access to your child's school information.</p>
+            </div>
+          </div>
+          <div class="empty-state" id="childSwitcher" style="margin-bottom:12px">
+            <b>Child account</b>
+            <p id="childSwitcherText">No linked child selected. If your child is not linked yet, contact your school administrator.</p>
+          </div>
+          <ul class="focus-list">
+            <li><span class="focus-dot"></span><div><b>Missing work & progress</b><span>Open Child's progress to view classes and due tasks.</span></div></li>
+            <li><span class="focus-dot"></span><div><b>Announcements</b><span>See lessons and activities shared by teachers.</span></div></li>
+            <li><span class="focus-dot"></span><div><b>Contact teacher</b><span>Messaging is not configured in this demo. Please contact the school or teacher directly.</span></div></li>
+          </ul>
+          <p class="hint" style="margin-top:12px;">Schoolwork is view-only for parent accounts. Grades and direct messaging appear only when enabled by the school.</p>
+        </div>
+
+        <div class="section-head">
+          <div>
+    
+      </section>
+
+
+      <section id="v-inbox" class="view" hidden>
+        <div class="ph">
+          <h1>Inbox</h1>
+          <p>Lessons and activities your teachers send arrive here.</p>
+        </div>
+        <div id="inbox"></div>
+        <div class="empty-state" id="inone" hidden><b>No messages yet</b><p>When a teacher sends a lesson or an activity, it will appear here.</p><a class="btn sec sm" href="#classes">Open Classes</a></div>
+      </section>
+
+      <section id="v-classes" class="view" hidden>
+        <div class="ph">
+          <h1 data-i="nClasses">Classes</h1>
+          <p>School year 2026 to 2027</p>
+        </div>
+
+        <div class="card panel" id="createClassPanel" hidden style="margin-bottom:16px;max-width:720px">
+          <div class="panel-head"><div><h2>Create class</h2><p class="muted">Create a class for your school.</p></div></div>
+          <div class="form-grid">
+            <div><label for="className">Class name</label><input id="className" type="text" placeholder="e.g. Science 8"></div>
+            <div><label for="classSection">Section</label><input id="classSection" type="text" placeholder="e.g. Rizal"></div>
+          </div>
+          <button class="btn" id="createClassBtn" type="button">Create class</button>
+          <p class="hint" id="createClassMsg" role="status"></p>
+        </div>
+
+        <div class="card panel" id="classCodePanel" hidden style="margin-bottom:16px;max-width:720px">
+          <div class="panel-head"><div><h2>Class join code</h2><p class="muted">Generate a code for students to join a class.</p></div></div>
+          <div class="form-grid">
+            <div><label for="codeClass">Class</label><select id="codeClass"></select></div>
+            <div style="display:flex;align-items:flex-end"><button class="btn sec" id="makeCodeBtn" type="button">Generate code</button></div>
+          </div>
+          <p class="hint" id="classCodeMsg" role="status"></p>
+        </div>
+
+        <div class="card panel" id="joinClassPanel" hidden style="margin-bottom:16px;max-width:720px">
+          <div class="panel-head"><div><h2>Join with code</h2><p class="muted">Enter the class code from your teacher.</p></div></div>
+          <p class="hint">Use the <b>Join a class or quiz</b> box on Home to enter your code.</p>
+          <a class="btn sec" href="#home">Go to Home</a>
+        </div>
+
+        <div class="cols">
+          <div class="card scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Class</th>
+                  <th>Section</th>
+                  <th>Teacher</th>
+                  <th>Progress</th>
+                </tr>
+              </thead>
+              <tbody id="classRows">
+                <tr id="classEmpty"><td colspan="4"><div class="empty-state"><b>No classes yet</b><p>Join a class with a code from your teacher, or create a class if you are a teacher/admin.</p><a class="btn sec sm" href="#home">Go to Home</a></div></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <aside class="card due">
+            <h2>Due this week</h2>
+            <p class="muted" id="dueCount" style="margin:4px 0 0;color:var(--muted)">0 of 0 done</p>
+            <ul id="due"></ul>
+            <p class="hint">Checklist marks are saved on this device. Submit work from your teacher’s assignment instructions.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="v-subjects" class="view" hidden>
+        <div class="ph">
+          <h1 data-i="nSubjects">Subjects</h1>
+          <p>Junior High School (Grades 7&ndash;10) and Senior High School (Grades 11&ndash;12).</p>
+        </div>
+        <div id="subjApp" class="subj-host"></div>
+      </section>
+
+      <section id="v-teach" class="view" hidden>
+        <div class="ph">
+          <h1>Lessons and activities</h1>
+          <p>Write a lesson or give an activity. Every student in the class receives it.</p>
+        </div>
+        <div class="cols">
+          <div class="card fm" style="padding:16px">
+            <div class="tabs" id="ttabs">
+              <button class="btn sec sm" type="button" data-k="lesson" aria-pressed="true">Lesson</button>
+              <button class="btn sec sm" type="button" data-k="activity" aria-pressed="false">Activity</button>
+            </div>
+            <label for="tcls" style="margin-top:0">Class</label>
+            <select id="tcls">
+              <option>Science 8</option>
+              <option>Mathematics 7</option>
+              <option>English 9</option>
+              <option>Filipino 8</option>
+            </select>
+            <label for="tti">Title</label>
+            <input id="tti" type="text" maxlength="120">
+            <label for="tbo">Content or instructions</label>
+            <textarea id="tbo" rows="5" maxlength="1500"></textarea>
+            <div id="tdue" hidden>
+              <label for="tdd">Due date</label>
+              <input id="tdd" type="date">
+            </div>
+            <button class="btn" id="tsend" type="button" style="margin-top:16px">Send lesson to class</button>
+            <p class="hint" id="tmsg" role="status"></p>
+          </div>
+          <aside class="card">
+            <h2 class="ch">Sent</h2>
+            <ul class="list" id="tsent" style="border:0"></ul>
+            <p class="hint" id="tnone" style="padding:0 16px 16px">Nothing sent yet.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="v-quiz" class="view" hidden>
+        <div class="ph">
+          <h1 data-i="nQuiz">Quizzes</h1>
+          <p>Practice quizzes for your class.</p>
+        </div>
+
+        <div class="card q">
+          <div id="intro">
+            <h2>15 seconds per question</h2>
+            <p style="color:var(--muted)">Answer faster to earn more points. On a keyboard, press 1 to 4 or A to D.</p>
+            <p class="hint" id="qempty" role="status" hidden>No quiz questions yet. Ask your teacher for a quiz code, or create one.</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button class="btn go" type="button">Start quiz</button>
+              <a class="btn sec" id="createQuizLink" href="#make" hidden>Create quiz</a>
+            </div>
+          </div>
+
+          <div id="play" hidden>
+            <div class="qtop">
+              <span id="qn"></span>
+              <span>Score: <span id="score">0</span></span>
+              <span><span id="time">15</span>s</span>
+            </div>
+            <div class="timer"><i id="bar"></i></div>
+            <div class="qtext" id="qtext"></div>
+            <div class="opts" id="opts"></div>
+            <div id="fb" role="status"></div>
+            <button class="btn" id="next" type="button" hidden>Next question</button>
+          </div>
+
+          <div id="end" hidden>
+            <h2>Quiz finished</h2>
+            <p>You scored <strong id="final">0</strong> points.</p>
+            <button class="btn go" type="button">Play again</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="v-cards" class="view" hidden>
+        <div class="ph">
+          <h1 data-i="nCards">Flashcards</h1>
+          <p>Click a card or press Space to flip it.</p>
+        </div>
+
+        <div class="card fc" id="fc" tabindex="0" role="button" aria-label="Flip card"></div>
+
+        <div class="fcbar">
+          <span class="hint" id="fcn" role="status"></span>
+          <button class="btn sec sm" id="fcagain" type="button">Review again</button>
+          <button class="btn sm" id="fcgot" type="button">Got it</button>
+          <button class="btn sm" id="fcrest" type="button" style="display:none">Study again</button>
+        </div>
+      </section>
+
+      <section id="v-notes" class="view" hidden>
+        <div class="ph">
+          <h1 data-i="nNotes">Notes</h1>
+          <p>Shared by teachers and approved before they appear</p>
+        </div>
+
+        <input id="nsearch" type="search" placeholder="Search notes" aria-label="Search notes" style="display:block;width:100%;max-width:320px;margin-bottom:12px">
+
+        <div class="tabs" id="chips">
+          <button class="btn sec sm" type="button" data-f="all" aria-pressed="true">All</button>
+          <button class="btn sec sm" type="button" data-f="Science" aria-pressed="false">Science</button>
+          <button class="btn sec sm" type="button" data-f="Math" aria-pressed="false">Math</button>
+          <button class="btn sec sm" type="button" data-f="English" aria-pressed="false">English</button>
+          <button class="btn sec sm" type="button" data-f="Filipino" aria-pressed="false">Filipino</button>
+        </div>
+
+        <p class="hint" id="nempty" hidden>No notes match. Try another word or choose All.</p>
+        <div class="empty-state" id="nfirst" role="status"><b>No notes yet</b><p>Notes shared by your teachers will appear here. You can also check your subjects for study materials.</p><a class="btn sec sm" href="#subjects">Open Subjects</a></div>
+
+        <ul class="card list" id="notes"></ul>
+      </section>
+
+      <section id="v-team" class="view" hidden>
+        <div class="ph">
+          <h1 data-i="nTeam">Group project</h1>
+          <p>Tasks and members you add are saved in this browser.</p>
+        </div>
+
+        <div class="cols">
+          <div class="card">
+            <div class="panel-head"><div><h2>Task board</h2><p class="muted">Add tasks and track progress.</p></div></div>
+            <form id="taskForm" class="form-grid" style="margin-bottom:12px">
+              <div><label for="taskName">Task</label><input id="taskName" type="text" placeholder="e.g. Write introduction"></div>
+              <div><label for="taskOwner">Assign to</label><select id="taskOwner"></select></div>
+              <div style="display:flex;align-items:flex-end"><button class="btn sec sm" type="submit">Add task</button></div>
+            </form>
+            <div class="empty-state" id="teamEmpty" hidden><b>No tasks yet</b><p>Add a member, then add a task to start your group project.</p></div>
+            <ul class="list" id="tasks" style="margin-top:12px"></ul>
+            <p class="hint" id="taskMessage" role="status"></p>
+          </div>
+
+          <aside class="card" style="padding:16px">
+            <h2 style="font-size:1.05rem">Members</h2>
+            <form id="memberForm" class="form-grid" style="margin:10px 0 12px">
+              <div><label for="memberName">Member name</label><input id="memberName" type="text" placeholder="e.g. Ana Reyes"></div>
+              <div style="display:flex;align-items:flex-end"><button class="btn sec sm" type="submit">Add member</button></div>
+            </form>
+            <p class="hint" id="memberMessage" role="status"></p>
+            <div id="contrib" style="margin-top:10px"></div>
+
+            <h2 style="font-size:1.05rem;margin-top:20px">Peer review</h2>
+
+            <label for="rmem" style="margin-top:8px">Teammate</label>
+            <select id="rmem"></select>
+
+            <label for="rscore">Score from 1 to 5</label>
+            <select id="rscore">
+              <option>5</option>
+              <option>4</option>
+              <option>3</option>
+              <option>2</option>
+              <option>1</option>
+            </select>
+
+            <button class="btn sm" id="rsend" type="button" style="margin-top:12px">Send review</button>
+            <p class="hint" id="rmsg" role="status"></p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="v-plan" class="view" hidden>
+        <div class="ph">
+          <h1 data-i="nPlan">Study plan</h1>
+          <p>Pick your exam date and Pluma plans your days.</p>
+        </div>
+
+        <div class="card pl" style="padding:16px;max-width:520px">
+          <label for="exsub" style="margin-top:0">Subject</label>
+          <select id="exsub">
+            <option>Science 8</option>
+            <option>Mathematics 7</option>
+            <option>English 9</option>
+            <option>Filipino 8</option>
+          </select>
+
+          <label for="exdate">Exam date</label>
+          <input id="exdate" type="date">
+
+          <button class="btn" id="mkplan" type="button" style="margin-top:16px">Make my plan</button>
+          <p class="err" id="planerr" role="alert"></p>
+        </div>
+
+        <ul class="card list" id="planout" hidden style="margin-top:16px;max-width:520px"></ul>
+      </section>
+
+      <section id="v-make" class="view" hidden>
+        <div class="ph">
+          <h1 data-i="nMake">Make a quiz</h1>
+          <p>Build a practice quiz and save it on this device.</p>
+        </div>
+
+        <div class="card mk" style="padding:16px;max-width:760px">
+          <label for="mq" style="margin-top:0">Question</label>
+          <input id="mq" type="text">
+
+          <div class="answer-builder">
+            <div class="answer-row"><label for="ma0">Answer A</label><div class="answer-inline"><input id="ma0" type="text"><label class="correct-pick"><input type="radio" name="correctAnswer" value="0" checked> Correct</label></div></div>
+            <div class="answer-row"><label for="ma1">Answer B</label><div class="answer-inline"><input id="ma1" type="text"><label class="correct-pick"><input type="radio" name="correctAnswer" value="1"> Correct</label></div></div>
+            <div class="answer-row"><label for="ma2">Answer C</label><div class="answer-inline"><input id="ma2" type="text"><label class="correct-pick"><input type="radio" name="correctAnswer" value="2"> Correct</label></div></div>
+            <div class="answer-row"><label for="ma3">Answer D</label><div class="answer-inline"><input id="ma3" type="text"><label class="correct-pick"><input type="radio" name="correctAnswer" value="3"> Correct</label></div></div>
+          </div>
+
+          <label for="mc">Correct answer</label>
+          <select id="mc">
+            <option value="0">A</option>
+            <option value="1">B</option>
+            <option value="2">C</option>
+            <option value="3">D</option>
+          </select>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+            <button class="btn sec" id="madd" type="button">Add question</button>
+            <button class="btn" id="mpub" type="button">Save quiz</button>
+          </div>
+          <p class="hint" id="mmsg" role="status">Quizzes are saved on this device for now. They are not published to a school class yet.</p>
+        </div>
+
+        <div class="card" style="padding:16px;max-width:760px;margin-top:16px">
+          <div class="panel-head"><div><h2>Quiz questions</h2><p class="muted">Preview, reorder, and remove questions before saving.</p></div></div>
+          <ul class="list" id="mqList"></ul>
+          <p class="hint" id="mqEmpty">No questions added yet.</p>
+        </div>
+      </section>
+
+      <section id="v-watch" class="view" hidden>
+        <div class="ph">
+          <p class="dash-kicker">School administration</p>
+          <h1 id="watchTitle">Monitoring</h1>
+          <p id="watchSub">Overview of activity, users, and shared content in this workspace.</p>
+        </div>
+        <div class="stats4" id="wstats"></div>
+
+        <div class="card scroll" id="peoplePanel">
+          <div class="panel-head people-panel-head">
+            <div>
+              <h2 class="ch" id="userSectionTitle" style="margin:0">People</h2>
+              <p class="muted" style="margin:4px 0 0">Registered users in this school.</p>
+            </div>
+          </div>
+          <div class="table-tools" id="peopleTools">
+            <input id="peopleSearch" type="search" placeholder="Search name or email" aria-label="Search people">
+            <select id="peopleRole"><option value="all">All roles</option><option value="student">Students</option><option value="teacher">Teachers</option><option value="parent">Parents</option><option value="school_admin">Admins</option></select>
+            <select id="peopleSort"><option value="name">Sort by name</option><option value="role">Sort by role</option><option value="date">Sort by date joined</option></select>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Date joined</th>
+              </tr>
+            </thead>
+            <tbody id="wusers"></tbody>
+          </table>
+        </div>
+
+        <div class="watch-grid">
+          <div class="card">
+            <h2 class="ch" id="eventsSectionTitle">Live activity</h2>
+            <div class="table-tools">
+              <select id="activityRole"><option value="all">All roles</option><option value="student">Students</option><option value="teacher">Teachers</option><option value="parent">Parents</option><option value="school_admin">Admins</option></select>
+              <select id="activityAction"><option value="all">All actions</option></select>
+              <input id="activityDate" type="date" aria-label="Filter by date">
+              <button class="btn sec sm" id="activityReset" type="button">Reset</button>
+            </div>
+            <ul class="list" id="wlog" style="border:0"></ul>
+          </div>
+          <div class="card">
+            <h2 class="ch">Sent by teachers</h2>
+            <ul class="list" id="wfeed" style="border:0"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="v-settings" class="view" hidden>
+        <div class="ph">
+          <h1 data-i="nSet">Settings</h1>
+          <p>Manage your profile, accessibility, and appearance preferences.</p>
+        </div>
+
+        <div class="settings-layout">
+          <aside class="card settings-nav" aria-label="Settings sections">
+            <button type="button" class="settings-nav-btn on" data-settab="profile">Profile</button>
+            <button type="button" class="settings-nav-btn" data-settab="accessibility">Accessibility</button>
+            <button type="button" class="settings-nav-btn" data-settab="appearance">Appearance</button>
+          </aside>
+
+          <div class="settings-panels">
+            <div class="card settings-panel" data-setpanel="profile">
+              <h2 class="setting-title">Profile</h2>
+              <p class="hint" style="margin-top:0;">Your account information for this workspace.</p>
+              <div class="profile-line">
+                <div class="side-avatar profile-avatar" id="settingsAvatar">G</div>
+                <div>
+                  <div class="profile-name" id="settingsName">Guest</div>
+                  <div class="hint" id="settingsRole">Role</div>
+                </div>
+              </div>
+              <p class="hint">Profile photo upload is not enabled in this version. Your avatar uses your account initial.</p>
+            </div>
+
+            <div class="card settings-panel" data-setpanel="accessibility" hidden>
+              <h2 class="setting-title">Accessibility</h2>
+              <p class="hint" style="margin-top:0;">Make Pluma easier to read and use.</p>
+
+              <label for="fsize" style="margin-top:0">Text size</label>
+              <select id="fsize">
+                <option value="100">Normal</option>
+                <option value="115">Large</option>
+                <option value="130">Extra large</option>
+              </select>
+
+              <label class="chk"><input type="checkbox" id="dys"> Dyslexia-friendly font</label>
+              <label class="chk"><input type="checkbox" id="hc"> High contrast</label>
+
+              <hr class="setting-divider">
+
+              <h3 class="setting-subtitle">Read aloud</h3>
+              <p class="hint">Use read aloud for on-screen instructions and page content.</p>
+              <button class="btn sec sm" id="say" type="button">Read aloud</button>
+
+              <hr class="setting-divider">
+
+              <h3 class="setting-subtitle">Notifications</h3>
+              <label class="chk"><input type="checkbox" id="sms"> Text me deadline reminders</label>
+              <input id="phone" type="text" placeholder="09171234567" aria-label="Mobile number" hidden style="margin-top:8px;width:100%">
+              <p class="hint" id="smsmsg" role="status">Text reminders are unavailable until your school enables a messaging provider.</p>
+            </div>
+
+            <div class="card settings-panel" data-setpanel="appearance" hidden>
+              <h2 class="setting-title">Appearance</h2>
+              <p class="hint" style="margin-top:0;">Choose a theme preset for Pluma.</p>
+
+              <label>Theme preset</label>
+              <div class="theme-presets" id="themePresets">
+                <button type="button" class="preset" data-preset="default"><span class="swatch" style="--sw:#F6F7F9"></span><span>Default</span></button>
+                <button type="button" class="preset" data-preset="paper"><span class="swatch" style="--sw:#FFFFFF"></span><span>Paper</span></button>
+                <button type="button" class="preset" data-preset="slate"><span class="swatch" style="--sw:#EEF2F6"></span><span>Slate</span></button>
+                <button type="button" class="preset" data-preset="warm"><span class="swatch" style="--sw:#F7F4EF"></span><span>Warm</span></button>
+              </div>
+              <input type="hidden" id="customBg" value="#F6F7F9">
+              <span id="colorValue" hidden>#F6F7F9</span>
+              <button class="btn sec sm" id="resetTheme" type="button">Reset to default</button>
+              <p class="hint" id="themeMessage" role="status">Theme preset applied.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <nav class="mbnav" aria-label="Mobile navigation">
+      <div class="side-links">
+        <a href="#home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9.5 20v-6h5v6"/></svg>
+          <span data-i="nHome">Home</span>
+        </a>
+        <a href="#classes">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M9 10v10"/></svg>
+          <span data-i="nClasses">Classes</span>
+        </a>
+        <a href="#inbox" data-r="student parent admin">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="m4 7 8 6 8-6"/></svg>
+          <span data-i="nInbox">Inbox</span>
+          <span class="bdg" id="mbdg" hidden>0</span>
+        </a>
+        <button type="button" id="mmoreBtn" aria-expanded="false" aria-controls="mmore">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+          <span>More</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  </div>
+
+  <script src="library/jquery.min.js"></script>
+  <script src="script.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="app.js"></script>
+</body>
+</html>

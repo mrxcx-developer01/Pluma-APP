@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: pluma-postgres-dev
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: pluma
+      POSTGRES_USER: pluma_app
+      POSTGRES_PASSWORD: pluma-local-dev-only
+    ports:
+      - "127.0.0.1:5435:5432"
+    volumes:
+      - pluma-postgres-data:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/001-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pluma_app -d pluma"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pluma-postgres-data:

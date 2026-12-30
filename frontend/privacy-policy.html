@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>Privacy Policy | Pluma</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="legal.css">
+</head>
+<body class="legal">
+  <header class="legal-head">
+    <a class="brand" href="index.html">Pluma</a>
+    <nav aria-label="Legal documents">
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+      <a href="terms.html">Terms and Conditions</a>
+    </nav>
+  </header>
+
+  <main class="legal-wrap">
+    <h1>Privacy Policy</h1>
+
+    <div class="notice" role="note">
+      <strong>Pre-production notice.</strong> This is a development build. Known security gaps are listed in
+      <code>security-pentest/PENTEST_REPORT.md</code>. <strong>Do not enter real student or family data until those gaps are closed.</strong>
+    </div>
+
+    <h2>1. Scope</h2>
+    <p>Pluma is a school learning workspace: classes, lessons, tasks, quizzes, notes, attendance, grades, notifications and parent progress. Each school controls its own school records. The Pluma operator runs the platform and handles account, security and operational data as agreed with the school. This Policy does not cover outside services such as Google Fonts or your school's email or messaging provider.</p>
+
+    <h2>2. What we collect</h2>
+    <ul>
+      <li><strong>Account:</strong> your name, email and password (stored only as a hash), plus your role and school membership.</li>
+      <li><strong>Sign-in:</strong> a short-lived access token and a refresh token (stored only as a hash). Your IP address is used briefly for rate limiting and may appear in server logs.</li>
+      <li><strong>Classes:</strong> class details (name, subject, section, grade level, teacher), enrollment, and one-time join codes (stored only as hashes).</li>
+      <li><strong>Learning records:</strong> lessons and announcements, tasks, submissions, grades and feedback, quiz answers and scores, notes, attendance, and related audit and notification records.</li>
+      <li><strong>Parent links:</strong> one-time link codes (stored only as hashes) and link status. A parent sees nothing about a student until the student confirms the link.</li>
+      <li><strong>On your device:</strong> sign-in tokens for the current tab, plus settings (language, theme, text size, accessibility), drafts and saved items in your browser. Clearing browser data signs you out.</li>
+      <li><strong>Not collected:</strong> file uploads are not enabled. We use no advertising or analytics cookies or SDKs.</li>
+    </ul>
+    <p><em>Current gap:</em> email ownership is not yet verified, and multi-factor authentication for staff is not yet available.</p>
+
+    <h2>3. Why we use it</h2>
+    <ul>
+      <li>Create and protect accounts, and enforce school roles.</li>
+      <li>Deliver classes, lessons, tasks, quizzes, notes and attendance.</li>
+      <li>Record and share grades, feedback and progress with the right people.</li>
+      <li>Let a parent follow a linked student's progress.</li>
+      <li>Keep the service secure, investigate misuse, and meet school and legal obligations.</li>
+    </ul>
+    <p>We never sell personal data or use student content for advertising.</p>
+
+    <h2>4. Who can see it</h2>
+    <div class="legal-table-wrap">
+      <table class="legal-table">
+        <thead><tr><th>Role</th><th>Can see</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Student</strong></td><td>Own profile and classes, published content without answer keys, own work, grades, notes and attendance</td></tr>
+          <tr><td><strong>Parent</strong></td><td>Nothing until the student confirms a link; then only that student's progress and attendance, read-only</td></tr>
+          <tr><td><strong>Teacher</strong></td><td>Their own classes: roster, content, submissions, grades and attendance</td></tr>
+          <tr><td><strong>School administrator</strong></td><td>Members, classes and records within their own school only</td></tr>
+          <tr><td><strong>Platform operator</strong></td><td>School setup, health and security logs; support access must be limited and audited</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>5. Children's privacy</h2>
+    <p>Pluma is used in schools and handles data about minors. Schools and guardians are responsible for the required consent before students are invited or allowed to register. Parent access always requires a student-confirmed link.</p>
+
+    <h2>6. Retention</h2>
+    <ul>
+      <li>Invitation codes last 2 days; class join codes 1–168 hours; parent link codes 24 hours.</li>
+      <li>Sign-in sessions last 15 minutes (access) and 14 days (refresh); they are revoked on sign-out, suspension or deactivation.</li>
+      <li>School records (grades, attendance, audit) are kept for the school's records. Automated retention and self-service export or deletion are <strong>not implemented yet</strong>.</li>
+    </ul>
+    <p>For access, correction, export or deletion, contact your school administrator.</p>
+
+    <h2>7. Security</h2>
+    <p>We use parameterized database queries, school and role checks on every request, hashed passwords and tokens, short-lived tokens, server-side quiz grading, an origin allowlist, and rate limiting on sign-in.</p>
+    <p><strong>Known gaps before production:</strong> no email verification or multi-factor authentication, no enforced HTTPS or strict security headers in the local build, incomplete audit coverage, and no automated retention or export. Details are in <code>security-pentest/PENTEST_REPORT.md</code>.</p>
+
+    <h2>8. Changes</h2>
+    <p>We may update this Policy as the service evolves. Material changes will be shared with school administrators. You may also raise a concern with your local data protection authority.</p>
+
+    <p class="legal-foot">Back to <a href="index.html">Pluma home</a> · Read the <a href="terms.html">Terms and Conditions</a></p>
+  </main>
+</body>
+</html>
